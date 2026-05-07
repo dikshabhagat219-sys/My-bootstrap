@@ -1,0 +1,327 @@
+
+/* PTS home page (responsive) */
+ /* hero section */
+.left p{
+  font-size: 18px;
+}
+
+.left-image img{
+    height: 30px;
+    width: 30px;
+}
+
+.star-img img{
+    height: 16px;
+    width: 16px;
+}
+
+.card-1{
+   transform: rotate(4deg);
+}
+
+.card-1{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .card-2{
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+.card-1:hover {
+    transform: rotate(5deg);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+  }  
+.card-2:hover {
+    transform: rotate(5deg);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+  }  
+
+.right{
+    margin-top: 100px;
+}
+
+/* social section */
+
+  .social-sec img{
+     width: 40px;
+     height: 40px;
+  }
+
+/* Platform section */
+.exclusive-card1 {
+  background:linear-gradient(140deg, #04192e01 0%, #4332b159 50%, #67d3db99 100%);
+} 
+
+.coach-card2 {
+  background:linear-gradient(140deg, #c78cdf01 0%, #d153be2c 50%, #d9234267 100%);
+}
+
+.intelligence-card3 {
+  background:linear-gradient(140deg, #1dbd8301 0%, #9ce34575 50%, #51f29999 100%);
+}
+
+.career-card4 {
+  background:linear-gradient(140deg, #e39f5189 0%, #b2c8375d 50%, #62e81a4b 100%);
+}
+
+.platform_box{
+    background: linear-gradient(to right, rgba(239, 21, 210, 0.596), rgb(132, 124, 190));
+}
+
+.exclusive-card1 .glob-img{
+   width: 60px;
+   height: 60px;
+   background-image: linear-gradient(90deg, #020024 0%, #090979 35%, #00d4ff 100%);
+}
+
+.exclusive-card1{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.exclusive-card1:hover {
+  transform: scaleY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+ .coach-card2 .thunder-img {
+  width: 60px;
+  height: 60px;
+  background-image: linear-gradient(90deg, #d84dba 0%, #7a2174 35%, #ff0019 100%);
+}
+  
+.coach-card2{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.coach-card2:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.intelligence-card3 .growth-img{
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #a6bd11 0%, #a3d826 35%, #2f940b 100%);
+}
+
+.intelligence-card3{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.intelligence-card3:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.career-card4 .rocket-img{
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #e5f10e 0%, #c79634 35%, #dcbe28 100%);
+}
+
+.career-card4{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.career-card4:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+/* succcess section (responsive)*/
+
+.AK-logo{
+   width: 60px;
+   height: 60px;
+   background: linear-gradient(130deg, #020024 0%, #090979e2 35%, #00d4ff 100%);
+}
+ 
+.success-card1{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.success-card1:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.ET-logo{
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(130deg, #c71f95 0%, #cd4148e2 35%, #ba1d98 100%);
+}
+
+.success-card2{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.success-card2:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.DC-logo{
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(130deg, #68c71f 0%, #16810ae2 35%, #1dba79 100%);
+}
+
+.success-card3{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.success-card3:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+/* careear section(responsive) */
+
+.career-sec{
+  background: linear-gradient(130deg,#a02ba0dc 0%,#652bc2 100%);
+}
+
+.career-sec h3{
+   font-size: 80px;
+}
+
+/* HIRE page  */
+
+/* dream section */
+.dream-sec h1{
+   font-size: 50px;
+   font-weight:780;
+}
+
+/* work section */
+
+.work-sec h2{
+   font-size: 50px;
+}
+
+/* Ready section */
+
+.ready-sec h2{
+   font-size: 60px;
+}
+
+.ready-sec .btn{
+  color:white;
+}
+
+.ready-sec .btn:hover{
+  color:#652bc2;
+}
+
+/* login page  */
+
+/* login section */
+
+.login .welcome{
+  color:#7637db;
+  background:linear-gradient(130deg, #4e0ebc13 0%, #9b107d25 35%, #b80b4d77 100%);
+}
+
+.login h1{
+  font-size: 60px;
+}
+
+.journey .rocket{
+  width:40px;
+  height: 40px;
+  background:linear-gradient(130deg, #0e81bab5 35%, #6103a5d6 100%);
+}
+.journey .flash{
+  width:40px;
+  height: 40px;
+  background:linear-gradient(130deg, #0e81bab5 35%, #6103a5d6 100%);
+}
+.journey .grow{
+  width:40px;
+  height: 40px;
+  background:linear-gradient(130deg, #0e81bab5 35%, #6103a5d6 100%);
+}
+.journey .medol{
+  width:40px;
+  height: 40px;
+  background:linear-gradient(130deg, #0e81bab5 35%, #6103a5d6 100%);
+}
+
+.login-form .google img{
+  width: 22px;
+  height: 22px;
+}
+
+
+/* Find jobs page  */
+ 
+/* upgrade container */
+
+.upgrade-box{
+  background:linear-gradient(140deg, #1f3bb7e5 0%, #1e5dd2bd 35%, #b80ba79a 100%);
+}
+
+/*interview Questions  page */
+
+.question  img{
+   width: 30px;
+   height: 30px;
+}
+
+.question .que:hover{
+   font-weight: bold;
+}
+
+/* post  page */
+ 
+.post img{
+    width: 50px;
+    height: 50px;
+}
+
+.post .pts:hover{
+  background:linear-gradient(130deg, #0e81ba2e 35%, #6103a537 100%);
+    
+}
+
+/* AI interview Que page   */
+
+.AIupgrade-box{
+  background:linear-gradient(135deg, #d0140de5 0%, #e0590bef 35%, #d3961bea 100%);
+}
+
+.alert-img {
+   height: 50px;
+   width: 50px;
+   background-color: rgba(0, 255, 255, 0.162);
+}
+
+.que-card img{
+  width: 70px;
+  height: 70px;
+  background-color: white;
+  /* border-radius: 20%; */
+}
+
+.que-card h3:hover{
+   color:rgb(0, 187, 255);
+}
+
+.que-card .language{
+  background:linear-gradient(135deg, #0be0bc27 35%, #c71bd349 100%); ;
+}
+
+.que-card{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.que-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.lang-img{
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.lang-btn:hover{
+  background-color: black;
+}
+

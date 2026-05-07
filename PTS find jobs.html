@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs </title>
+    <!-- Bootstrap link  -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!-- Css file -->
+    <link rel="stylesheet" href="./CSS/ProtachStack.css">
+    <!-- CSS media querry link -->
+    <link rel="stylesheet" href="./CSS/PTS ( MEDIA QUERRY).css">
+    <!-- Font awesome link  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!-- Header section -->
+    <nav class="navbar navbar-expand-lg  bg-body-tertiary ">
+        <div class="container-fluid">
+            <div class="container d-flex justify-content-between">
+                <div class="">
+                    <img src="./PTS WEB images/pts_logo2.1_15B5sxyki (1).webp" alt="pts_logo1" style="width:50px">
+                    <span class="text-danger fw-bolder">ProTechStack </span>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav gap-3 ">
+                    <li class="nav-item dropdown  ">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Product
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item font-black" href="http://127.0.0.1:5500/ProteckStack.html">Home
+                            <li>ProTechStack-Aaccelerate your tech career</li>
+                            </a>
+                    </li>
+                    <li><a class="dropdown-item Bold" href="#">Job Portal
+                    <li>Discover exclusive tech job oppotunities</li>
+                    </a></li>
+                    <li><a class="dropdown-item" href="#">TEch Intelligence
+                    <li>Stay ahead with real-time tech insights</li>
+                    </a></li>
+                    <li><a class="dropdown-item text-black" href="#">AI Interview Coach
+                    <li>Master technical interviews with AL-powered coaching</li>
+                    </a></li>
+                    <li><a class="dropdown-item font-black" href="#">Career Accelerator
+                    <li>Fast-track your career with expert guidence</li>
+                    </a></li>
+                    <li><a class="dropdown-item" href="#">Pricing
+                    <li>Choose the right plan for your career goals</li>
+                    </a></li>
+                </ul>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link active" aria-current="page"
+                        href="http://127.0.0.1:5500/PTS%20AI%20Interview%20Question.html">Ai Mock
+                        interview</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="http://127.0.0.1:5500/PTS%20find%20jobs.html">Find Jobs</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="http://127.0.0.1:5500/PTS%20Interview%20Que%20.html">Interview
+                        Questions</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="http://127.0.0.1:5500/PTS%20Post.html">Posts</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="http://127.0.0.1:5500/PTS%20Hire%20.html">Hire</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="http://127.0.0.1:5500/PTS%20login.html">login</a>
+                </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- find section -->
+    <div class="d-flex">
+        <!-- side bar -->
+        <div class="fixed col-3  hidden lg:block h-screen top-16 bg-white ">
+            <div class="flex flex-col" style="height:calc(100vh - 50px)">
+                <nav class="flex-1 px mt-4 flex flex-col justify-between">
+                    <div class="h-full">
+                        <ul type="none">
+                            <li class="">
+                                <div class="btn btn-light">
+                                    <a href="http://127.0.0.1:5500/PTS%20Post.html"
+                                        class="text-decoration-none d-flex gap-2">
+                                        <i class="fa-solid fa-book-open fs-4" style="color: rgb(31, 74, 117);"></i>
+                                        <span class="text-dark ">Feed</span>
+                                    </a>
+                                </div>
+                            </li>
+
+                            <li class="mt-2">
+                                <p class="d-inline-flex gap-1">
+                                    <button class="btn btn-light d-flex gap-5" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseJobs" aria-expanded="false"
+                                        aria-controls="collapseJobs">
+                                        <div class="">
+                                            <i class="fa-solid fa-suitcase" style="color: rgb(31, 74, 117);"></i>
+                                            <span>Jobs</span>
+                                        </div>
+
+                                        <div class="">
+                                            <span class="badge text-success"
+                                                style="background-color: rgba(163, 234, 92, 0.368);">New</span>
+                                            <i class="fa-solid fa-angle-right" style="color: rgb(31, 74, 117);"></i>
+                                        </div>
+                                    </button>
+                                </p>
+
+                                <div class="collapse" id="collapseJobs">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="http://127.0.0.1:5500/PTS%20find%20jobs.html"
+                                            class="text-decoration-none">
+                                            <button class="btn-2 btn-light col-12" type="submit">
+                                                <i class="fa-solid fa-magnifying-glass"
+                                                    style="color: rgb(31, 74, 117);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">Search Jobs</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="collapse" id="collapseJobs">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="http://127.0.0.1:5501/protech%20stack.html"
+                                            class="text-decoration-none">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-regular fa-bookmark" style="color: rgb(31, 74, 117);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">Saved Jobs</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="mt-2">
+                                <p class="d-inline-flex gap-1">
+                                    <button class="btn btn-light d-flex gap-2" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseAI" aria-expanded="false" aria-controls="collapseAI">
+                                        <div class="">
+                                            <i class="fa-solid fa-robot" style="color: rgb(31, 74, 117);"></i>
+                                            <span>AI Interview</span>
+                                        </div>
+
+                                        <div class="">
+                                            <span class="badge text-success"
+                                                style="background-color: rgba(163, 234, 92, 0.368);">Pro</span>
+                                            <i class="fa-solid fa-angle-right" style="color: rgb(31, 74, 117);"></i>
+                                        </div>
+                                    </button>
+                                </p>
+
+                                <div class="collapse" id="collapseAI">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="http://127.0.0.1:5500/PTS%20AI%20Interview%20Question.html"
+                                            class="text-decoration-none">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-solid fa-robot" style="color: rgb(31, 74, 117);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">Tech Interview</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="collapse" id="collapseAI">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="http://127.0.0.1:5500/PTS%20login.html" class="text-decoration-none">
+                                            <button class="btn btn-light col-12 " type="submit">
+                                                <i class="fa-regular fa-clock" style="color: rgb(31, 74, 117);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">My Session</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="mt-2">
+                                <div class="btn btn-light">
+                                    <a href="#" class="text-decoration-none d-flex gap-2">
+                                        <i class="fa-solid fa-arrow-trend-up" style="color: rgb(31, 74, 117);"></i>
+                                        <span class="text-dark ">Tech Trends</span>
+                                    </a>
+                                </div>
+                            </li>
+
+
+                            <li class="mt-2">
+                                <p class="d-inline-flex gap-1">
+                                    <button class="btn btn-light d-flex gap-2" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#collapseQue" aria-expanded="false" aria-controls="collapseQue">
+                                        <div class="">
+                                            <i class="fa-regular fa-message" style="color: rgb(31, 74, 117);"></i>
+                                            <span>Interview Questions</span>
+                                        </div>
+
+                                        <div class="">
+                                            <i class="fa-solid fa-angle-right" style="color: rgb(31, 74, 117);"></i>
+                                        </div>
+                                    </button>
+
+                                </p>
+                                <div class="collapse" id="collapseQue">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="http://127.0.0.1:5500/PTS%20Interview%20Que%20.html"
+                                            class="text-decoration-none text-center">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-solid fa-book-open" style="color: rgb(31, 74, 117);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">All Questions</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="collapse" id="collapseQue">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="#" class="text-decoration-none text-center">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-brands fa-js" style="color: rgb(255, 212, 59);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">JavaScript</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="collapse" id="collapseQue">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="#" class="text-decoration-none text-center">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-brands fa-python" style="color: rgb(52, 157, 213);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">Python</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div class="collapse" id="collapseQue">
+                                    <div class="d-flex  flex-column gap-2 ms-5">
+                                        <a href="#" class="text-decoration-none ">
+                                            <button class="btn btn-light col-12" type="submit">
+                                                <i class="fa-brands fa-php" style="color: rgb(52, 157, 213);"></i>
+                                                <span class="" style="color: rgb(23, 26, 210);">PHP</span>
+                                            </button>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- main section -->
+        <div class="container bg-secondary-subtle p-5 col-9 ">
+            <div class=" bg-white pt-4 p-4  rounded-3">
+                <div class="select-box d-flex gap-3 pe-4">
+                    <div class="select-1 col-6">
+                        <input class="form-control  shadow-sm p-2" type="text" placeholder="Default input"
+                            aria-label="default input example">
+                    </div>
+
+                    <div class="select-1 col-6 ">
+                        <select class="form-select  form-select-lg shadow-sm " aria-label="Default select example">
+                            <option selected>Select experience level</option>
+                            <option value="1">Select your experience level</option>
+                            <option value="2">Intern</option>
+                            <option value="3">Entry level</option>
+                            <option value="4">Associate</option>
+                            <option value="5">Mid-Senior level</option>
+                            <option value="6">Director</option>
+                        </select>
+                    </div>
+                </div>
+
+
+                <div class="select-box d-flex gap-3 pe-4 pt-4">
+                    <div class="select-2 col-6 ">
+                        <select class="form-select form-select-lg shadow-sm " aria-label="Default select example">
+                            <option selected>Select workplace type</option>
+                            <option value="1">Select Job Location Type (Remote/Hybrid)</option>
+                            <option value="2">On-site</option>
+                            <option value="3">Hybrid</option>
+                            <option value="4">Remote</option>
+                        </select>
+                    </div>
+
+                    <div class="select-2 col-6 ">
+                        <select class="form-select form-select-lg shadow-sm p-2" aria-label="Default select example">
+                            <option selected>Select Region</option>
+                            <option value="">Select your country/region</option>
+                            <option value="">Global</option>
+                            <option value="">USA</option>
+                            <option value="">India</option>
+                            <option value="">Canada</option>
+                            <option value="">Australia</option>
+
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- upgrade container -->
+            <div class="upgrade mt-4">
+                <div class="container">
+                    <div class="upgrade-box d-flex justify-content-between pt-3 rounded-3 p-3">
+                        <div class="upgrade-txt d-flex gap-2 ">
+                            <div class="crown-img ">
+                                <i class="fa-brands fa-square-web-awesome fs-1 "
+                                    style="color: hsla(195, 40%, 98%, 0.669);"></i>
+                            </div>
+
+                            <div class="text-white">
+                                <div class="">
+                                    <span>Upgrade to Pro 🇮🇳</span>
+                                    <span class="badge text-bg-success rounded-pill">Special Discount Applied For Indian
+                                        Users</span>
+                                </div>
+                                <div class="">
+                                    <p>Unlock all features and get 10 AI Interview Sessions per month</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="now-btn mt-1">
+                            <button type="button" class="btn btn-light text-primary fw-bold ">
+                                <i class="fa-regular fa-star" style="color: rgb(27, 34, 194);"></i>
+                                Upgrade Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- filter container -->
+
+            <div class="mt-4">
+                <div class="mt-1">
+                    <!-- <button type="button"
+                        class="btn btn-light text-primary fs-5 shadow-lg border border-primary ps-3 pe-4">
+                        <i class="fa-solid fa-filter" style="color: rgb(38, 48, 238);"></i>
+                        Filter
+                    </button> -->
+
+                    <button type="button"
+                        class="btn btn-light  text-primary fs-5 shadow-lg border border-primary ps-3 pe-4"
+                        data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@mdo"> <i
+                            class="fa-solid fa-filter" style="color: rgb(38, 48, 238);"></i>
+                        Filter</button>
+                </div>
+
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                        <div class="modal-content modal-dialog">
+                            <div class="modal-header ">
+                                <div class="">
+                                    <h1 class="modal-title fs-4" id="exampleModalLabel">Filter Jobs</h1>
+                                    <p class="text-secondary">Narrow down your job search with these filters.</p>
+                                </div>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form>
+                                    <div class="mb-3">
+                                        <label for="recipient-name" class="col-form-label fw-bold fs-5">Keyword</label>
+                                        <input type="text" class="form-control shadow-sm" id="recipient-name "
+                                            placeholder="Search Job Title">
+                                    </div>
+
+                                    <div class="">
+                                        <h4>Region</h4>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option1" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Global
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option1" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                USA
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option1" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                India
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option1" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Canada
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option1" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Australia
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="">
+                                        <h4>Job Location Type </h4>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                On-Site
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Hybrid
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios1" value="option" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Remote
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <div class="">
+                                        <h4>Experience</h4>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                 Intern
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Entry level
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Asssociate 
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                                Mid Senior level
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="exampleRadios"
+                                                id="exampleRadios2" value="option2" checked>
+                                            <label class="form-check-label" for="exampleRadios1">
+                                               Director
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                </form>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                <button type="button" class="btn btn-primary">Apply Filters</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Js link -->
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <!-- Font awesome js link -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"
+        integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
